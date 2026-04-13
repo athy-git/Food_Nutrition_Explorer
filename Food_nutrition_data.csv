@@ -1,0 +1,54 @@
+Food Name,Category,Calories,Protein,Fat,Sugar,Carbs
+Apple,Fruit,52,0.3,0.2,10,14
+Banana,Fruit,96,1.3,0.3,12,27
+Orange,Fruit,47,0.9,0.1,9,12
+Mango,Fruit,60,0.8,0.4,14,15
+Grapes,Fruit,69,0.7,0.2,16,18
+Watermelon,Fruit,30,0.6,0.2,6,8
+Pineapple,Fruit,50,0.5,0.1,10,13
+,,,,,,
+Chicken Breast,Protein,165,31,3.6,0,0
+Egg,Protein,155,13,11,1.1,1.1
+Boiled Egg White,Protein,52,11,0.2,0.7,0.7
+Salmon,Protein,208,20,13,0,0
+Tuna,Protein,132,28,1,0,0
+Beef,Protein,250,26,15,0,0
+Lentils,Protein,116,9,0.4,2,20
+,,,,,,
+Milk,Dairy,42,3.4,1,5,5
+Cheese,Dairy,402,25,33,1.3,1.3
+Yogurt,Dairy,59,10,0.4,3.6,3.6
+,,,,,,
+Rice,Grain,130,2.7,0.3,0,28
+Brown Rice,Grain,112,2.6,0.9,0,23
+Bread,Grain,265,9,3.2,5,49
+Oats,Grain,68,2.4,1.4,0.5,12
+Pasta,Grain,131,5,1.1,1.1,25
+,,,,,,
+Broccoli,Vegetable,55,3.7,0.6,1.7,11
+Spinach,Vegetable,23,2.9,0.4,0.4,3.6
+Carrot,Vegetable,41,0.9,0.2,4.7,10
+Potato,Vegetable,77,2,0.1,1,17
+Tomato,Vegetable,18,0.9,0.2,2.6,4
+Cucumber,Vegetable,15,0.7,0.1,1.7,3
+,,,,,,
+Burger,Fast Food,295,17,14,7,30
+Pizza,Fast Food,266,11,10,3.6,33
+French Fries,Fast Food,312,3.4,15,0.3,41
+Fried Chicken,Fast Food,320,20,20,0,8
+Hot Dog,Fast Food,290,11,26,2,4
+,,,,,,
+Coke,Beverage,140,0,0,39,39
+Pepsi,Beverage,150,0,0,41,41
+Orange Juice,Beverage,45,0.7,0.2,8,10
+Coffee,Beverage,2,0.3,0,0,0
+Tea,Beverage,1,0,0,0,0
+,,,,,,
+Chocolate,Dessert,546,4.9,31,48,61
+Ice Cream,Dessert,207,3.5,11,21,24
+Cake,Dessert,257,3,9,26,34
+Donut,Dessert,452,5,25,21,51
+,,,,,,
+Almonds,Healthy,579,21,50,4.4,22
+Walnuts,Healthy,654,15,65,2.6,14
+Peanuts,Healthy,567,25,49,4.7,16
